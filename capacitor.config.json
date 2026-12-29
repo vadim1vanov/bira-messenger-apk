@@ -1,0 +1,14 @@
+{
+  "appId": "com.biramessenger.app",
+  "appName": "Bira Messenger",
+  "webDir": "www",
+  "server": {
+    "url": "https://bira-messenger.com",
+    "androidScheme": "https",
+    "cleartext": false,
+    "allowNavigation": [
+      "bira-messenger.com",
+      "www.bira-messenger.com"
+    ]
+  }
+}
